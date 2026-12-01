@@ -1,0 +1,14 @@
+NOTICE — HeteroTrain Explorer
+
+Original Explorer code and documentation are provided under the
+Non-Commercial Research and Portfolio License (LicenseRef-NC-Research-1.0).
+Commercial use requires prior written authorization. Third-party components
+remain under their own terms.
+
+This repository contains aggregate recorded metrics and teaching fixtures only.
+It does not distribute model weights, tokenizers, corpora, prompts, token
+arrays, raw rank logs, checkpoint binaries or private evidence archives.
+
+The companion training-system repository is TianBao-HeteroTrain. The Explorer
+never launches or controls training. Archive verification checks included bytes
+and inventory hashes; it does not verify absent model weights.

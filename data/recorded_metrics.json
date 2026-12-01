@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "scope": "recorded final evidence; historic ABBA separate; no new GPU runs",
+  "model": {
+    "parameters": 8189195264,
+    "layers": 36,
+    "hidden": 4096,
+    "intermediate": 12288,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "max_context": 40960,
+    "world_size": 2,
+    "resident_layers": 16,
+    "resident_params_per_rank": 1543571456
+  },
+  "training": {
+    "final_step": 2516,
+    "max_real_sequence": 7939,
+    "status": "PASS",
+    "production_promoted": false,
+    "full_corpus_epoch": false,
+    "trajectory_equivalence_tested": false,
+    "final_624_step_target_tokens": 17309
+  },
+  "historical_abba": {
+    "input_tps_a": 141.653759,
+    "input_tps_b": 265.394299,
+    "input_tokens": 16371,
+    "target_tokens": 17,
+    "source_grade": "historical V5.4g8d F2c FIX1, not remeasured"
+  },
+  "thread_screen": [
+    {
+      "threads": 2,
+      "step_s": 41.334710964001715,
+      "optimizer_s": 18.4115,
+      "tok_s": 12.060528727958314
+    },
+    {
+      "threads": 4,
+      "step_s": 41.13131845899625,
+      "optimizer_s": 18.6115,
+      "tok_s": 12.123221683285735
+    },
+    {
+      "threads": 8,
+      "step_s": 41.824702831043396,
+      "optimizer_s": 17.7165,
+      "tok_s": 11.918801066860155
+    },
+    {
+      "threads": 12,
+      "step_s": 40.6584732029587,
+      "optimizer_s": 17.8995,
+      "tok_s": 12.261375085295413
+    },
+    {
+      "threads": 16,
+      "step_s": 43.891201958525926,
+      "optimizer_s": 19.503999999999998,
+      "tok_s": 11.36084301668389
+    },
+    {
+      "threads": 24,
+      "step_s": 43.811403288913425,
+      "optimizer_s": 20.126,
+      "tok_s": 11.378906311569015
+    },
+    {
+      "threads": 32,
+      "step_s": 46.07615835103206,
+      "optimizer_s": 21.2765,
+      "tok_s": 10.829630865455316
+    }
+  ],
+  "overlap": {
+    "serial_step_s": 41.334710964001715,
+    "overlap_step_s": 40.73825812007999,
+    "threads_per_rank": 2,
+    "serial_native_s": 10.445390493492596,
+    "overlap_native_s": 8.471331034088507
+  },
+  "dp_eval": {
+    "cases": 189,
+    "dp1_s": 216.85394798405468,
+    "dp2_s": 113.24716718296986,
+    "speedup": 1.9148730460841517,
+    "identical_answers": 189,
+    "total": 189,
+    "max_reference_nll_sum_delta": 0.0
+  },
+  "capacity": {
+    "training_32k": {
+      "scope": "synthetic, single step, reset BF16 optimizer, activation offload, P10",
+      "input_per_rank": 32768,
+      "input_global": 65536,
+      "step_s": 194.56990624696482,
+      "allocated_gib": 14.41,
+      "reserved_gib": 20.725,
+      "physical_residency_proven": false,
+      "status": "RECOVERED_LOG_PASS"
+    },
+    "inference_40k": {
+      "scope": "synthetic, BF16 split layers, 8 decode steps",
+      "context": 40960,
+      "cache_bytes_total": 6039797760,
+      "prefill_s": 44.5377297999803,
+      "decode_s": 1.8971966609824449,
+      "status": "PASS",
+      "physical_residency_proven": false
+    },
+    "real_long_lab": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "reason": "PREFLIGHT interrupted; no training worker; final integrity recorded true"
+    }
+  },
+  "quality": {
+    "objective_correct": 86,
+    "objective_total": 115,
+    "math_correct": 1,
+    "math_total": 30,
+    "short_nll": 0.3205778506946331,
+    "long_exact": 3,
+    "long_cases": 8
+  },
+  "provenance": {
+    "final_archive_sha256": "0e69ab20d92ba1e69f1526fe13ce3b7f04bc23ae521db369421e878773fd0e84",
+    "inventory_files": 339,
+    "files": [
+      "post2516_readonly_audit.json",
+      "eval_short_comparison.json",
+      "closeout training_report.json",
+      "nested closeout evaluation.json",
+      "real lab summary.json"
+    ]
+  }
+}

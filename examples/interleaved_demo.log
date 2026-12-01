@@ -1,0 +1,3 @@
+Synthetic demonstration log (not a recorded training experiment)
+{"event":"lab_step","rank":0,"step":1}{"event":"lab_step","rank":1,"step":1}
+{"event":"LAB_BF16_SUCCESS","rank":0}{"event":"LAB_BF16_SUCCESS","rank":1}
