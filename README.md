@@ -29,6 +29,19 @@ See [evidence scope](references/FACTS.md) and [recorded metrics](data/recorded_m
 
 ## Quick start
 
+### One-click research workspace (v0.2)
+
+```bash
+python launch_demo.py
+```
+
+The launcher automatically selects a free loopback port, prints a clickable URL and tries to open the default browser. Open the printed link if WSL/browser integration cannot start it. Press Ctrl+C to stop. Optional flags: `--no-browser`, `--port 0` (OS assigned), `--port 9000` (explicit).
+
+The new browser workspace includes training-state breakdown, KV cache, DP/FSDP/TP/PP/CP communication estimates, optimizer overlap, benchmark statistics, multi-rank log inspection, local evidence verification, and project case studies. The new communication/optimizer models are educational assumptions, not historical implementations or GPU measurements. The original CLI remains compatible. Archive verification in the browser requires the local launcher; static HTML remains usable for all other tools. See [v0.2 guide](docs/EXPLORER_V02.md).
+
+### CLI (unchanged)
+
+
 Python 3.10+; standard library only.
 
 ```bash

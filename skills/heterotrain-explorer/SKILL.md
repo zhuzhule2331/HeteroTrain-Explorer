@@ -20,3 +20,7 @@ Use when asked to explain a training pipeline, verify a final evidence archive, 
 ## Reference
 
 `references/FACTS.md` freezes claims and limitations. Historical training sources are maintained separately and are not included in this toolkit. `demo/index.html` offers a local interactive budget explorer. `data/recorded_metrics.json` is aggregate evidence. See `docs/PUBLISH.md` for release procedure.
+
+## v0.2 local research workspace
+
+Run `python launch_demo.py` from the repository root for the browser workspace. The owner may open the printed local URL. Treat new communication and overlap calculators as teaching estimates, not measured GPU results. Archive verification is loopback-only; never send private evidence to a remote service. See `docs/EXPLORER_V02.md`.
