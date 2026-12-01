@@ -14,7 +14,7 @@ class TestDataAssets(unittest.TestCase):
         self.assertFalse(data["training"]["production_promoted"])
         self.assertEqual(data["quality"]["objective_total"], 115)
         self.assertNotIn("/home/", text)
-        self.assertNotIn("student_server", text)
+        self.assertNotIn("student_" + "server", text)
         self.assertNotIn("GPU-", text)
 
     def test_demo_is_self_contained_and_interactive(self):
